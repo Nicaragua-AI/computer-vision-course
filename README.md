@@ -23,7 +23,7 @@ Sigue el orden de los 5 capítulos (10 laboratorios). Los laboratorios `1a` y `1
 | 5 | [lab5a · Segmentación semántica](lab5a_semantic_segmentation.ipynb) | FCN, convoluciones dilatadas, DeepLabV3 y métrica mIoU | Opcional | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicaragua-AI/computer-vision-course/blob/main/lab5a_semantic_segmentation.ipynb) |
 | 5 | [lab5b · U-Net desde cero](lab5b_unet.ipynb) | Encoder-decoder, skip connections, Dice y ablación en Oxford-IIIT Pet | Recomendada | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Nicaragua-AI/computer-vision-course/blob/main/lab5b_unet.ipynb) |
 
-Cada laboratorio incluye explicación teórica, código guiado, un **reto final** con pistas y una **solución de referencia** etiquetada como `solution` al final del cuaderno.
+Cada laboratorio incluye explicación teórica, videos recomendados, código guiado, guías para interpretar los resultados, un **reto práctico** con pistas y una **solución de referencia** etiquetada como `solution` al final del cuaderno.
 
 <details>
 <summary><strong>Calendario sugerido para club de estudio (10 sesiones de 90 min)</strong></summary>
